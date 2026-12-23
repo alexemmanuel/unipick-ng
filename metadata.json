@@ -1,0 +1,6 @@
+{
+  "name": "UniMatch NG",
+  "description": "Smart Nigerian University Brochure & Admission Intelligence Engine for JAMB/UTME and Direct Entry candidates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
