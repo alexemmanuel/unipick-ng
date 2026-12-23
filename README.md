@@ -121,7 +121,7 @@ No placeholder or fabricated figures are returned on error.
 ## Deployment Modes
 
 - **Full-Stack Host (AI Studio Publish, Render, Railway, etc.):** Runs `npm run build` and `npm start` (`node server.ts`) with `GEMINI_API_KEY` set. Enables live AI chat, live web university lookup, and full offline PWA functionality.
-- **Static Host (GitHub Pages via `.github/workflows/deploy-pages.yml`):** Serves the built SPA with `VITE_BASE_PATH=/Unimatch/`. All matching, No-JAMB mode, Rescue My Slot, Parent Brief, Explorer, Deadlines, Compare, manual school entry, and the offline Brochure RAG assistant work fully without a server; live `/api/chat` and `/api/lookup-university` require a backend host.
+- **Static Host (GitHub Pages via `.github/workflows/deploy-pages.yml`):** Serves the built SPA with relative asset paths (`VITE_BASE_PATH=./`, e.g. at `/unipick-ng/`). All matching, No-JAMB mode, Rescue My Slot, Parent Brief, Explorer, Deadlines, Compare, manual school entry, and the offline Brochure RAG assistant work fully without a server; live `/api/chat` and `/api/lookup-university` require a backend host.
 
 ## JSON Feed & Auto-Sync Format
 

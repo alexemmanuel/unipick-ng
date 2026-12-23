@@ -50,7 +50,7 @@ export function isValidHttpUrl(raw: string): boolean {
 export function isValidFeedUrl(raw: string): boolean {
   const trimmed = raw.trim();
   if (!trimmed) return false;
-  if (trimmed.startsWith('/') && !trimmed.startsWith('//')) {
+  if (trimmed.startsWith('./') || (trimmed.startsWith('/') && !trimmed.startsWith('//'))) {
     return true;
   }
   return isValidHttpUrl(trimmed);

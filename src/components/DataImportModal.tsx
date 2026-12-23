@@ -89,7 +89,7 @@ export const DataImportModal: React.FC<DataImportModalProps> = ({
     try {
       const fullUrl =
         typeof window !== 'undefined'
-          ? `${window.location.origin}${DEFAULT_FEED_URL}`
+          ? new URL(DEFAULT_FEED_URL, window.location.href).toString()
           : DEFAULT_FEED_URL;
       await navigator.clipboard.writeText(fullUrl);
       setCopiedFeedUrl(true);
@@ -135,7 +135,7 @@ export const DataImportModal: React.FC<DataImportModalProps> = ({
     const cleanWebhook = draftWebhookUrl.trim();
 
     if (cleanFeed && !isValidFeedUrl(cleanFeed)) {
-      setError('Feed URL must start with https://, http://, or a relative /path.json');
+      setError('Feed URL must start with https://, http://, ./, or /');
       return;
     }
     if (cleanWebhook && !isValidHttpUrl(cleanWebhook)) {
